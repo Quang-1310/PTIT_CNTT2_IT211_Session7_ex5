@@ -10,7 +10,7 @@ import ra.edu.ptit_cntt2_it211_session7_ex5.exception.InvalidAddressException;
 @Aspect
 @Component
 public class TransactionAspect {
-    @Before("execution(* com.re.ss7b5.service.TransactionService.performTransaction(..))")
+    @Before("execution(* ra.edu.ptit_cntt2_it211_session7_ex5.service.TransactionService.performTransaction(..))")
     public void validateTransaction(JoinPoint joinPoint) {
         Object[] args = joinPoint.getArgs();
 
